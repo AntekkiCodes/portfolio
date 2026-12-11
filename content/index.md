@@ -92,7 +92,7 @@ I am a bilingual young professional passionate about bridging business operation
 
   <div class="project-card">
     <img src="preview-duda.png" alt="Catalog product listings" />    
-    <h3><a href="notes/projects/moyers-website">Moyers Farm eCommere</a></h3>
+    <h3><a href="notes/projects/moyers-website">Moyers Farm eCommerce</a></h3>
     <p>Co-op term: front-facing public website for Moyers Farm</p>
     <div class="skill-chips">
       <a class="internal skill-chip" href="tags/duda">duda</a>

@@ -12,7 +12,7 @@ tags:
 **Co-op Workplace project** — redesign catalog and visit card page in the public website of [Moyers Farm](https://moyersfarm.com/).
 
 ## Context
-Going back to my co-op term with Moyers Apple Products Inc. as my employer, they have hired me as their IT generalist assistent. My first day was very welcoming and friendly. Even after our contract ended, I'm still thankfull and have only warm memories to share.
+Going back to my co-op term with Moyers Apple Products Inc. as my employer, they have hired me as their IT generalist assistant. My first day was very welcoming and friendly. Even after our contract ended, I'm still thankful and have only warm memories to share.
 
 
 ## My Contribution

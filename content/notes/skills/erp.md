@@ -39,4 +39,4 @@ What I bring to an ERP project: clarity in how to reflect your business operatio
 - Documentation and user training
 - Change management with the people who use the system
 
-Applied in the following projects: [[notes/projects/crm|Web-based CRM]], [[notes/projects/moyers-website|Moyers Farm website]]. See also [[notes/skills/web|web development]].
+Applied in the following projects: [[notes/projects/seasonal-catalog|Seasonal Catalog for Odoo 18]], [[notes/projects/documentation|Odoo documentation]], [[notes/projects/crm|Web-based CRM]], [[notes/projects/moyers-website|Moyers Farm website]]. See also [[notes/skills/web|web development]].
